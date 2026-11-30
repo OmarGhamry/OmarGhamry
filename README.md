@@ -1,236 +1,181 @@
-<!--
-  Omar Ghamry — GitHub profile
-  Theme: Solo Leveling / Shadow Monarch
-  Keep project links and contact details current as the portfolio evolves.
--->
-
 <div align="center">
 
-<img src="./assets/blue-shadow-banner.svg" width="100%" alt="Omar Ghamry — custom Shadow Monarch system profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=240&text=OMAR%20GHAMRY&fontSize=62&fontColor=C4B5FD&color=0:0b0620,50:2e1065,100:1e3a8a&stroke=8B5CF6&strokeWidth=2&animation=fadeIn&desc=%E3%80%8E%20SHADOW%20MONARCH%20%C2%B7%20ENGINEER%20IN%20TRAINING%20%E3%80%8F&descSize=17&descAlignY=72" width="100%" alt="Omar Ghamry - Shadow Monarch banner" />
 
-<a href="https://omarghamry.github.io/Omar_portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-ENTER_THE_GATE-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/OmarGhamry?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-082F49?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-<a href="http://www.linkedin.com/in/omarghamry"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=45&lines=%5BSYSTEM%5D+A+new+player+has+been+detected.;Building+software+that+solves+real+problems.;Turning+data+into+decisions.;Always+learning.+Always+building.+ARISE." alt="Typing animation" />
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=760&height=45&lines=Building+software+that+solves+real+problems.;Turning+data+into+decisions.;Exploring+the+world+of+embedded+systems.;Always+learning.+Always+building." alt="Developer tagline animation" />
+<a href="https://omarghamry.github.io/Omar_portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-ENTER_THE_GATE-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="http://www.linkedin.com/in/omarghamry"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-1E40AF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:omarghamry2005@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND_A_SIGNAL-4C1D95?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
 ---
 
-## 🏰 BLUE SHADOW MONARCH HQ
-
-<div align="center">
-
-<a href="COMMAND-CENTER.md">
-  <img src="./assets/blue-hq-dashboard.svg" width="100%" alt="Shadow Monarch project intelligence map — software, data, and systems domains" />
-</a>
-
-<a href="COMMAND-CENTER.md"><img src="https://img.shields.io/badge/OPEN_COMMAND_CENTER-Explore_All_Projects-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="Open command center" /></a>
-
-<sub>One map for my software, data, and hardware engineering journey.</sub>
-
-</div>
-
----
-
-## 🔷 SYSTEM PROFILE
+## ðŸªŸ STATUS WINDOW
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="55%" valign="top">
 
-I'm **Omar Ghamry**, a Computer & Systems Engineering student at **Zagazig University**.
-
-I enjoy working across software and engineering — from building web applications with **C# and ASP.NET Core**, to exploring **Data Analytics and Machine Learning**, and designing **embedded and digital systems**.
-
-My approach is simple: learn by building, solve practical problems, and keep improving one project at a time.
-
-**Current direction**
-- Full-Stack Development — ASP.NET Core, React, SQL
-- Data & Machine Learning — Python, Power BI, scikit-learn
-- Embedded Systems — Arduino, ESP32, digital design
+```text
+â•”â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•—
+â•‘  [ STATUS ]                        â•‘
+â• â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•£
+â•‘  NAME     : Omar Ghamry            â•‘
+â•‘  JOB      : Engineer in Training   â•‘
+â•‘  GUILD    : Zagazig University     â•‘
+â•‘  MAJOR    : Computer & Systems Eng.â•‘
+â•‘  TITLE    : Shadow Monarch (WIP)   â•‘
+â•‘  MAIN     : C# / ASP.NET Core      â•‘
+â•‘  SIDE     : Data / ML / Embedded   â•‘
+â•‘  RANK     : Leveling Up            â•‘
+â•šâ•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+```
 
 </td>
-<td width="42%" valign="top">
+<td width="45%" valign="top">
 
-<div align="center">
+I build web apps with **C# and ASP.NET Core**, explore **data analytics and machine learning**, and design **embedded and digital systems**.
 
-### ⚔️ PLAYER STATUS
-
-| Attribute | Status |
-|:--|:--|
-| **Class** | Engineer in Training |
-| **Guild** | Zagazig University |
-| **Specialty** | Software & Systems |
-| **Main Weapon** | C# / ASP.NET Core |
-| **Side Skills** | Data · ML · Embedded |
-| **Current Rank** | Leveling Up |
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=OmarGhamry&style=for-the-badge&color=0284c7&label=PROFILE+VISITORS" alt="Profile visitors" />
-
-</div>
-</td>
-</tr>
-</table>
-
-## 🖥️ THE SYSTEM INTERFACE
-
-<div align="center">
-
-| SYSTEM MODULE | STATUS | ACTIVE TOOLSET |
-|:--|:--:|:--|
-| **Application Engineering** | 🔵 ONLINE | C# · ASP.NET Core · React |
-| **Data Intelligence** | 🟣 ONLINE | Python · SQL · Power BI |
-| **Embedded Systems** | 🟡 IN DEVELOPMENT | Arduino · ESP32 · Proteus |
-| **Machine Learning** | 🟡 IN DEVELOPMENT | Pandas · NumPy · scikit-learn |
-
-<sub>STATUS IS A SNAPSHOT OF MY LEARNING JOURNEY — NOT A CLAIM OF EXPERTISE.</sub>
-
-</div>
+I learn by building, solve practical problems, and ship one project at a time.
 
 > **CORE DIRECTIVE:** Build things that work. Understand how they work. Make the next version better.
 
-## 🎯 CURRENT MISSION
+</td>
+</tr>
+</table>
+
+## ðŸ“ˆ STAT ALLOCATION
+
+<div align="center">
+
+| STAT | FOCUS | RANK (self-assessed) |
+|:--|:--|:--:|
+| ðŸ—¡ï¸ **STR** Â· Application Engineering | C# Â· ASP.NET Core Â· EF Core Â· SQL Server Â· React | `B` |
+| ðŸ§  **INT** Â· Data & ML | Python Â· Pandas Â· NumPy Â· scikit-learn Â· Power BI (DAX) | `C` |
+| âš™ï¸ **AGI** Â· Embedded Systems | Arduino Â· ESP32 Â· ATmega328P Â· Proteus | `C` |
+| ðŸ”® **SENSE** Â· Digital Design | VHDL Â· hardware-oriented design | `D` |
+
+<sub>RANKS ARE MY OWN SNAPSHOT OF WHERE I AM IN THE LEARNING JOURNEY. NOT A CLAIM OF EXPERTISE. EVERY RANK GOES UP.</sub>
+
+</div>
+
+## âš”ï¸ ACTIVE QUESTS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🛗 Smart Elevator Control System
-**Embedded Systems · Arduino · Proteus**
+### ðŸ›— Smart Elevator Control System
+**`RANK: B QUEST`** Â· Embedded Â· Proteus
 
-Designing an elevator control system with floor requests, motor direction control, sensor-based positioning, and request handling.
+Four-floor elevator model with floor requests, direction control and sensor-based positioning. Currently in the planning and design stage.
 
-<sub>MISSION: IN PROGRESS</sub>
+<sub>STATUS: â³ IN PROGRESS</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 🌐 .NET Full-Stack Development
-**C# · ASP.NET Core Web API · SQL · React**
+### ðŸŒ .NET Full-Stack Path
+**`RANK: B QUEST`** Â· C# Â· ASP.NET Core Â· SQL Â· React
 
-Building practical full-stack skills and working toward complete, maintainable web applications.
+Building toward complete, maintainable web applications.
 
-<sub>MISSION: IN PROGRESS</sub>
+<sub>STATUS: â³ IN PROGRESS</sub>
 
 </td>
 </tr>
 </table>
 
-## 🏆 SELECTED PROJECTS
-
-A selection of projects across software engineering, data, machine learning, and digital systems.
+## ðŸ† QUEST LOG
 
 <div align="center">
 
-<a href="https://github.com/OmarGhamry/Educational-Platform">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=OmarGhamry&repo=Educational-Platform&theme=tokyonight&hide_border=true" alt="Educational Platform repository card" />
-</a>
-<a href="https://github.com/OmarGhamry/Smart-Elevator-Control-System">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=OmarGhamry&repo=Smart-Elevator-Control-System&theme=tokyonight&hide_border=true" alt="Smart Elevator Control System repository card" />
-</a>
-<a href="https://github.com/OmarGhamry/Data-Job-Dashboard">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=OmarGhamry&repo=Data-Job-Dashboard&theme=tokyonight&hide_border=true" alt="Data Job Dashboard repository card" />
-</a>
-<a href="https://github.com/OmarGhamry/HCIA_FocusDNA_ML">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=OmarGhamry&repo=HCIA_FocusDNA_ML&theme=tokyonight&hide_border=true" alt="FocusDNA ML repository card" />
-</a>
-<a href="https://github.com/OmarGhamry/Netflix_DashBoasrd">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=OmarGhamry&repo=Netflix_DashBoasrd&theme=tokyonight&hide_border=true" alt="Netflix Analysis repository card" />
-</a>
-<a href="https://github.com/OmarGhamry/Cryptographic_Coprocessor">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=OmarGhamry&repo=Cryptographic_Coprocessor&theme=tokyonight&hide_border=true" alt="Cryptographic Coprocessor repository card" />
-</a>
+<a href="https://github.com/OmarGhamry/Educational-Platform"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=OmarGhamry&repo=Educational-Platform&theme=tokyonight&bg_color=0b0620&title_color=a78bfa&icon_color=8b5cf6&border_color=4c1d95" alt="Educational Platform" /></a>
+<a href="https://github.com/OmarGhamry/Smart-Elevator-Control-System"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=OmarGhamry&repo=Smart-Elevator-Control-System&theme=tokyonight&bg_color=0b0620&title_color=a78bfa&icon_color=8b5cf6&border_color=4c1d95" alt="Smart Elevator" /></a>
+<a href="https://github.com/OmarGhamry/Data-Job-Dashboard"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=OmarGhamry&repo=Data-Job-Dashboard&theme=tokyonight&bg_color=0b0620&title_color=a78bfa&icon_color=8b5cf6&border_color=4c1d95" alt="Data Job Dashboard" /></a>
+<a href="https://github.com/OmarGhamry/HCIA_FocusDNA_ML"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=OmarGhamry&repo=HCIA_FocusDNA_ML&theme=tokyonight&bg_color=0b0620&title_color=a78bfa&icon_color=8b5cf6&border_color=4c1d95" alt="FocusDNA ML" /></a>
+<a href="https://github.com/OmarGhamry/Cryptographic_Coprocessor"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=OmarGhamry&repo=Cryptographic_Coprocessor&theme=tokyonight&bg_color=0b0620&title_color=a78bfa&icon_color=8b5cf6&border_color=4c1d95" alt="Cryptographic Coprocessor" /></a>
+<a href="https://github.com/OmarGhamry/hardware-tasks"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=OmarGhamry&repo=hardware-tasks&theme=tokyonight&bg_color=0b0620&title_color=a78bfa&icon_color=8b5cf6&border_color=4c1d95" alt="Hardware tasks" /></a>
 
 </div>
 
 <details>
-<summary><b>📜 Open the quest log — project details</b></summary>
+<summary><b>ðŸ“œ Open the full quest log</b></summary>
 
-| Project | What it explores | Main tools |
+| Quest | Objective | Weapons |
 |:--|:--|:--|
-| [Educational Platform](https://github.com/OmarGhamry/Educational-Platform) | Courses, exams, and student-focused web features | C# · ASP.NET Core · SQL |
-| [Smart Elevator](https://github.com/OmarGhamry/Smart-Elevator-Control-System) | Elevator control, floor requests, and sensor-based movement | Arduino · Embedded C/C++ · Proteus |
-| [Data Job Dashboard](https://github.com/OmarGhamry/Data-Job-Dashboard) | Insights into the data job market | Power BI · DAX · Power Query |
-| [FocusDNA ML](https://github.com/OmarGhamry/HCIA_FocusDNA_ML) | Predictive analysis of focus and session success | Python · Pandas · scikit-learn |
-| [Netflix Analysis](https://github.com/OmarGhamry/Netflix_DashBoasrd) | Exploring content trends and catalog data | Power BI · Data Analysis |
-| [Cryptographic Coprocessor](https://github.com/OmarGhamry/Cryptographic_Coprocessor) | Hardware-oriented cryptographic design | VHDL · Digital Design |
+| [Educational Platform](https://github.com/OmarGhamry/Educational-Platform) | Teachers share materials, students access content | C# Â· ASP.NET Core Â· SQL Server |
+| [Smart Elevator](https://github.com/OmarGhamry/Smart-Elevator-Control-System) | Elevator control, floor requests, sensor movement | Embedded Â· Proteus |
+| [Data Job Dashboard](https://github.com/OmarGhamry/Data-Job-Dashboard) | Insights into the data job market | Power BI Â· DAX |
+| [FocusDNA ML](https://github.com/OmarGhamry/HCIA_FocusDNA_ML) | Predictive analysis of focus and session success | Python Â· Jupyter |
+| [Netflix Analysis](https://github.com/OmarGhamry/Netflix_DashBoasrd) | Content trends and catalog data | Power BI |
+| [Cryptographic Coprocessor](https://github.com/OmarGhamry/Cryptographic_Coprocessor) | Hardware-oriented cryptographic design | VHDL |
+| [Hardware Tasks](https://github.com/OmarGhamry/hardware-tasks) | LED patterns and button input with low-level registers | ATmega328P Â· C++ Â· Proteus |
+| [Portfolio](https://github.com/OmarGhamry/Omar_portfolio) | Responsive personal site | HTML Â· CSS Â· JS |
 
 </details>
 
-## 🧰 TECH ARSENAL
+## ðŸ§° SHADOW ARMY (TECH ARSENAL)
 
 <div align="center">
 
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=cs,python,java,cpp,js,html,css&theme=dark" alt="C sharp, Python, Java, C++, JavaScript, HTML and CSS" />
-
-**FRAMEWORKS & DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=dotnet,react,bootstrap,tailwind,git,github,vscode,visualstudio&theme=dark" alt="Dotnet, React, Bootstrap, Tailwind, Git, GitHub, VS Code and Visual Studio" />
-
-**DATA & DATABASES**
-
-<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="MySQL and SQLite" />
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-
-**EMBEDDED & DIGITAL DESIGN**
-
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-<img src="https://img.shields.io/badge/VHDL-543978?style=for-the-badge" alt="VHDL" />
+<img src="https://skillicons.dev/icons?i=cs,python,java,cpp,js,html,css&theme=dark" alt="Languages" />
+<br/>
+<img src="https://skillicons.dev/icons?i=dotnet,react,bootstrap,tailwind,git,github,vscode,visualstudio&theme=dark" alt="Frameworks and tools" />
+<br/><br/>
+<img src="https://img.shields.io/badge/SQL%20Server-4C1D95?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+<img src="https://img.shields.io/badge/MySQL-1E3A8A?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/Power%20BI-6D28D9?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI" />
+<img src="https://img.shields.io/badge/Pandas-4338CA?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-1E40AF?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/scikit--learn-5B21B6?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/Arduino-3730A3?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+<img src="https://img.shields.io/badge/ESP32-1E3A8A?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+<img src="https://img.shields.io/badge/VHDL-7C3AED?style=for-the-badge" alt="VHDL" />
 
 </div>
 
-## 📊 HUNTER STATISTICS
+## ðŸ“Š HUNTER STATISTICS
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=OmarGhamry&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmarGhamry&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=OmarGhamry&show_icons=true&theme=tokyonight&bg_color=0b0620&title_color=a78bfa&icon_color=8b5cf6&text_color=c4b5fd&border_color=4c1d95&rank_icon=github" alt="GitHub stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmarGhamry&layout=compact&langs_count=8&theme=tokyonight&bg_color=0b0620&title_color=a78bfa&text_color=c4b5fd&border_color=4c1d95" alt="Top languages" />
 
-<img width="75%" src="https://streak-stats.demolab.com?user=OmarGhamry&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img width="75%" src="https://streak-stats.demolab.com?user=OmarGhamry&theme=tokyonight&background=0b0620&ring=8b5cf6&fire=a78bfa&currStreakLabel=c4b5fd&border=4c1d95" alt="Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=OmarGhamry&bg_color=020817&color=7dd3fc&line=0284c7&point=e0f2fe&area=true&hide_border=true&custom_title=SHADOW%20ENERGY%20%E2%80%94%20CONTRIBUTION%20ACTIVITY" width="100%" alt="GitHub contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=OmarGhamry&bg_color=0b0620&color=a78bfa&line=7c3aed&point=ddd6fe&area=true&hide_border=true&custom_title=SHADOW%20ENERGY%20-%20CONTRIBUTION%20ACTIVITY" width="100%" alt="Activity graph" />
 
 </div>
 
-## 🐍 THE BLUE SHADOW SERPENT
+## ðŸ SHADOW SERPENT
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarGhamry/OmarGhamry/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarGhamry/OmarGhamry/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/OmarGhamry/OmarGhamry/output/github-snake.svg" width="100%" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/OmarGhamry/OmarGhamry/output/github-snake.svg" width="100%" />
 </picture>
 
 </div>
 
-## 🤝 JOIN MY PARTY
+## ðŸ¤ JOIN MY PARTY
 
 <div align="center">
 
-**Have an idea, a project, or an opportunity? Let's build something meaningful.**
+**Have an idea, a project or an opportunity? Let's clear a dungeon together.**
 
-<a href="https://omarghamry.github.io/Omar_portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="http://www.linkedin.com/in/omarghamry"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:omarghamry2005@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://omarghamry.github.io/Omar_portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="http://www.linkedin.com/in/omarghamry"><img src="https://img.shields.io/badge/LINKEDIN-1E40AF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:omarghamry2005@gmail.com"><img src="https://img.shields.io/badge/EMAIL-4C1D95?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<br/><br/>
+<br/>
 
-### 🌑 ARISE.
+### ðŸŒ‘ ARISE.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:0284c7,55:082F49,100:080510" width="100%" alt="Purple wave footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:7c3aed,55:2e1065,100:0b0620" width="100%" alt="Footer" />
 
 </div>
